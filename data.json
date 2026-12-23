@@ -12425,6 +12425,12 @@
       "remainingBalance": 98.68,
       "unitPrice": 0.977,
       "timestamp": "2026-12-23T15:16:06.651Z"
+    },
+    {
+      "remainingKwh": 94.22,
+      "remainingBalance": 92.05,
+      "unitPrice": 0.977,
+      "timestamp": "2026-12-23T20:43:13.369Z"
     }
   ]
 }
